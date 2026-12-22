@@ -23,8 +23,11 @@ Patch-test inside the elbow for 24 hours; do not wear it if skin itches or redde
 
 
 def main() -> None:
-    # Gate: UTF-8, 1-900 characters, not only whitespace.
+    # Gate: UTF-8, 1-900 characters, not only whitespace. Also guard
+    # the recipe's essentials so a future edit cannot silently drop
+    # the maceration or the patch-test note the judge requires.
     assert TEXT.strip() and 1 <= len(TEXT) <= 900
+    assert "Macerate 3 weeks" in TEXT and "Patch-test" in TEXT
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:

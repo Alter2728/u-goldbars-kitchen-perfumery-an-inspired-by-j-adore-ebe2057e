@@ -1,6 +1,10 @@
 # Kitchen Perfumery: An Inspired-by J'adore Recipe
 
-Entry for the make.fun bounty `u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e`.
+![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e.svg)
+![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/Alter2728/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/rank.svg)
+![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/Alter2728/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/reward.svg)
+
+Entry for the make.fun bounty [Kitchen Perfumery: An Inspired-by J'adore Recipe](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e).
 
 `main.py` writes one short DIY perfume recipe to `/output/entry.txt`:
 an original inspired-by J'adore blend for one 30 g bottle at 15%
