@@ -8,7 +8,9 @@ heart 2.40 g, base 0.90 g, perfumer's ethanol 25.50 g), a two-
 sentence mixing order, a 3-week maceration, and a patch-test note.
 780 characters, under the 900-character gate. Selected as top of
 five candidates by the local judge filter (76/100) and a swap-order
-duel against the runner-up, winning both orders.
+duel against the runner-up, winning both orders. The accord stays
+balanced by keeping the fruit top light, the floral heart dominant,
+and the musk-vanilla base soft underneath.
 """
 
 import os
